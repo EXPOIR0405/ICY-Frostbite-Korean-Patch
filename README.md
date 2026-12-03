@@ -1,5 +1,9 @@
 # ICY: Frostbite Edition 비공식 한국어 패치
 
+[![ICY: Frostbite Edition](https://cdn.cloudflare.steamstatic.com/steam/apps/680480/header.jpg)](https://store.steampowered.com/app/680480/)
+
+<sub>이미지: 스팀 상점 페이지 (© Inner Void Interactive)</sub>
+
 스팀 게임 **ICY: Frostbite Edition**을 한국어로 플레이할 수 있게 해 주는 **비공식 팬 번역**입니다.
 
 > ⚠️ **비공식 번역입니다.**
